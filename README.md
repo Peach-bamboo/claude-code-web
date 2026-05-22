@@ -17,20 +17,20 @@
 | **权限确认** | 危险操作前的模态确认框，支持键盘（ESC） | `/danger` 触发确认，点击 Confirm 才执行 |
 | 错误处理 | 未知命令、handler 异常捕获并友好提示 | `/unknown` → 提示 "Unknown command" |
 
-> 🎥 [在线演示](https://你的部署地址)（可选）
+> 🎥 [在线演示](https://peach-bamboo.github.io/claude-code-web/)
 
 ## 🚀 快速开始
 
 ### 本地运行
 
 ```bash
-git clone https://github.com/你的用户名/claude-code-web.git
+git clone https://github.com/Peach-bamboo/claude-code-web.git
 cd claude-code-web
 npm install
 npm run dev
 ```
 
-访问 http://localhost:5173 即可体验。
+访问 https://peach-bamboo.github.io/claude-code-web/ 即可体验。
 
 ### 构建生产版本
 
@@ -100,7 +100,11 @@ claude-code-web/
 - `src/commands/` – 命令定义、注册器、内置命令实现
 - `src/permission/` 与 `src/ui/ConfirmDialog.tsx` – 权限确认的 Promise 包装模式
 
-详细的分析笔记可以在 [预留] 查看。
+详细的分析笔记可以在 `docs/` 目录下查看，建议从以下内容开始：
+
+- `docs/README.md`：笔记索引
+- `docs/01-terms.md`：术语理解
+- 后续还会持续补充命令系统、权限确认和 UI 相关分析
 
 ## 🤝 贡献
 
